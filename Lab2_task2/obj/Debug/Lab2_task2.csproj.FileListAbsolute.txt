@@ -1,0 +1,10 @@
+C:\Users\vika\Desktop\Lab2_task2\Lab2_task2\bin\Debug\Lab2_task2.exe.config
+C:\Users\vika\Desktop\Lab2_task2\Lab2_task2\bin\Debug\Lab2_task2.exe
+C:\Users\vika\Desktop\Lab2_task2\Lab2_task2\bin\Debug\Lab2_task2.pdb
+C:\Users\vika\Desktop\Lab2_task2\Lab2_task2\obj\Debug\Lab2_task2.csproj.AssemblyReference.cache
+C:\Users\vika\Desktop\Lab2_task2\Lab2_task2\obj\Debug\Lab2_task2.Form1.resources
+C:\Users\vika\Desktop\Lab2_task2\Lab2_task2\obj\Debug\Lab2_task2.Properties.Resources.resources
+C:\Users\vika\Desktop\Lab2_task2\Lab2_task2\obj\Debug\Lab2_task2.csproj.GenerateResource.cache
+C:\Users\vika\Desktop\Lab2_task2\Lab2_task2\obj\Debug\Lab2_task2.csproj.CoreCompileInputs.cache
+C:\Users\vika\Desktop\Lab2_task2\Lab2_task2\obj\Debug\Lab2_task2.exe
+C:\Users\vika\Desktop\Lab2_task2\Lab2_task2\obj\Debug\Lab2_task2.pdb
