@@ -1,27 +1,16 @@
-﻿using System.Windows.Forms;
-using System;
-
-namespace Lab2_task3
+﻿namespace lab2
 {
     partial class Form1
     {
+        /// <summary>
+        /// Обязательная переменная конструктора.
+        /// </summary>
         private System.ComponentModel.IContainer components = null;
-        private PictureBox pictureBoxOriginal;
-        private PictureBox pictureBoxResult;
-        private TrackBar trackBarHue;
-        private TrackBar trackBarSaturation;
-        private TrackBar trackBarValue;
-        private Label labelHue;
-        private Label labelSaturation;
-        private Label labelValue;
-        private Button buttonLoad;
-        private Button buttonSave;
-        private OpenFileDialog openFileDialog;
-        private SaveFileDialog saveFileDialog;
-        private Label labelHueValue;
-        private Label labelSaturationValue;
-        private Label labelValueValue;
 
+        /// <summary>
+        /// Освободить все используемые ресурсы.
+        /// </summary>
+        /// <param name="disposing">истинно, если управляемый ресурс должен быть удален; иначе ложно.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -31,136 +20,158 @@ namespace Lab2_task3
             base.Dispose(disposing);
         }
 
+        #region Код, автоматически созданный конструктором форм Windows
+
+        /// <summary>
+        /// Требуемый метод для поддержки конструктора — не изменяйте 
+        /// содержимое этого метода с помощью редактора кода.
+        /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.pictureBoxOriginal = new PictureBox();
-            this.pictureBoxResult = new PictureBox();
-            this.trackBarHue = new TrackBar();
-            this.trackBarSaturation = new TrackBar();
-            this.trackBarValue = new TrackBar();
-            this.labelHue = new Label();
-            this.labelSaturation = new Label();
-            this.labelValue = new Label();
-            this.buttonLoad = new Button();
-            this.buttonSave = new Button();
-            this.openFileDialog = new OpenFileDialog();
-            this.saveFileDialog = new SaveFileDialog();
-            this.labelHueValue = new Label();
-            this.labelSaturationValue = new Label();
-            this.labelValueValue = new Label();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea5 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend5 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series9 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.Series series10 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.chart1 = new System.Windows.Forms.DataVisualization.Charting.Chart();
+            this.button1 = new System.Windows.Forms.Button();
+            this.pictureBox4 = new System.Windows.Forms.PictureBox();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.chart1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // pictureBox2
+            // 
+            this.pictureBox2.BackColor = System.Drawing.SystemColors.AppWorkspace;
+            this.pictureBox2.Location = new System.Drawing.Point(3, 213);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(308, 205);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox2.TabIndex = 2;
+            this.pictureBox2.TabStop = false;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BackColor = System.Drawing.SystemColors.AppWorkspace;
+            this.pictureBox1.Location = new System.Drawing.Point(3, 2);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(308, 205);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox1.TabIndex = 3;
+            this.pictureBox1.TabStop = false;
+            // 
+            // pictureBox3
+            // 
+            this.pictureBox3.BackColor = System.Drawing.SystemColors.AppWorkspace;
+            this.pictureBox3.Location = new System.Drawing.Point(317, 213);
+            this.pictureBox3.Name = "pictureBox3";
+            this.pictureBox3.Size = new System.Drawing.Size(308, 205);
+            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox3.TabIndex = 4;
+            this.pictureBox3.TabStop = false;
+            //
+            // pictureBox4
+            // 
+            this.pictureBox4.BackColor = System.Drawing.SystemColors.AppWorkspace;
+            this.pictureBox4.Location = new System.Drawing.Point(317, 2);
+            this.pictureBox4.Name = "pictureBox4";
+            this.pictureBox4.Size = new System.Drawing.Size(308, 205);
+            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox4.TabIndex = 7;
+            this.pictureBox4.TabStop = false;
+            // 
+            // 
+            // chart1
+            // 
+            chartArea5.Name = "ChartArea1";
+            this.chart1.ChartAreas.Add(chartArea5);
+            legend5.Name = "Legend1";
+            this.chart1.Legends.Add(legend5);
+            this.chart1.Location = new System.Drawing.Point(631, 2);
+            this.chart1.Name = "chart1";
+            series9.ChartArea = "ChartArea1";
+            series9.Legend = "Legend1";
+            series9.Name = "equalG";
+            series10.ChartArea = "ChartArea1";
+            series10.Legend = "Legend1";
+            series10.Name = "differentG";
+            this.chart1.Series.Add(series9);
+            this.chart1.Series.Add(series10);
+            this.chart1.Size = new System.Drawing.Size(383, 300);
+            this.chart1.TabIndex = 5;
+            this.chart1.Text = "chart1";
+            // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(631, 308);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(75, 23);
+            this.button1.TabIndex = 6;
+            this.button1.Text = "Загрузить изображение";
+            this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
+            //
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(115, 421);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(33, 13);
+            this.label1.TabIndex = 8;
+            //this.label1.Text = "equal";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(451, 421);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(45, 13);
+            this.label2.TabIndex = 9;
+            //this.label2.Text = "different";
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(1024, 441);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.pictureBox4);
+            this.Controls.Add(this.button1);
+            this.Controls.Add(this.chart1);
+            this.Controls.Add(this.pictureBox3);
+            this.Controls.Add(this.pictureBox1);
+            this.Controls.Add(this.pictureBox2);
+            this.Name = "Form1";
+            this.Text = "Form1";
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.chart1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
 
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxOriginal)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxResult)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.trackBarHue)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.trackBarSaturation)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.trackBarValue)).BeginInit();
-
-            // Form
-            this.Text = "RGB to HSV Converter";
-            this.ClientSize = new System.Drawing.Size(900, 600);
-            this.StartPosition = FormStartPosition.CenterScreen;
-
-            // PictureBox для оригинального изображения
-            this.pictureBoxOriginal.Location = new System.Drawing.Point(20, 20);
-            this.pictureBoxOriginal.Size = new System.Drawing.Size(400, 300);
-            this.pictureBoxOriginal.SizeMode = PictureBoxSizeMode.Zoom;
-            this.pictureBoxOriginal.BorderStyle = BorderStyle.FixedSingle;
-
-            // PictureBox для результата
-            this.pictureBoxResult.Location = new System.Drawing.Point(20, 330);
-            this.pictureBoxResult.Size = new System.Drawing.Size(400, 300);
-            this.pictureBoxResult.SizeMode = PictureBoxSizeMode.Zoom;
-            this.pictureBoxResult.BorderStyle = BorderStyle.FixedSingle;
-
-            // Кнопка загрузки
-            this.buttonLoad.Location = new System.Drawing.Point(450, 20);
-            this.buttonLoad.Size = new System.Drawing.Size(150, 30);
-            this.buttonLoad.Text = "Загрузить изображение";
-            this.buttonLoad.Click += new EventHandler(this.buttonLoad_Click);
-
-            // Кнопка сохранения
-            this.buttonSave.Location = new System.Drawing.Point(450, 60);
-            this.buttonSave.Size = new System.Drawing.Size(150, 30);
-            this.buttonSave.Text = "Сохранить результат";
-            this.buttonSave.Enabled = false;
-            this.buttonSave.Click += new EventHandler(this.buttonSave_Click);
-
-            // Настройки TrackBar для Hue
-            this.trackBarHue.Location = new System.Drawing.Point(450, 130);
-            this.trackBarHue.Size = new System.Drawing.Size(400, 45);
-            this.trackBarHue.Minimum = -180;
-            this.trackBarHue.Maximum = 180;
-            this.trackBarHue.Value = 0;
-            this.trackBarHue.TickFrequency = 30;
-            this.trackBarHue.Scroll += new EventHandler(this.trackBar_Scroll);
-
-            // Настройки TrackBar для Saturation
-            this.trackBarSaturation.Location = new System.Drawing.Point(450, 230);
-            this.trackBarSaturation.Size = new System.Drawing.Size(400, 45);
-            this.trackBarSaturation.Minimum = -100;
-            this.trackBarSaturation.Maximum = 100;
-            this.trackBarSaturation.Value = 0;
-            this.trackBarSaturation.TickFrequency = 20;
-            this.trackBarSaturation.Scroll += new EventHandler(this.trackBar_Scroll);
-
-            // Настройки TrackBar для Value
-            this.trackBarValue.Location = new System.Drawing.Point(450, 330);
-            this.trackBarValue.Size = new System.Drawing.Size(400, 45);
-            this.trackBarValue.Minimum = -100;
-            this.trackBarValue.Maximum = 100;
-            this.trackBarValue.Value = 0;
-            this.trackBarValue.TickFrequency = 20;
-            this.trackBarValue.Scroll += new EventHandler(this.trackBar_Scroll);
-
-            // Labels
-            this.labelHue.Location = new System.Drawing.Point(450, 110);
-            this.labelHue.Size = new System.Drawing.Size(100, 20);
-            this.labelHue.Text = "Оттенок:";
-
-            this.labelHueValue.Location = new System.Drawing.Point(750, 110);
-            this.labelHueValue.Size = new System.Drawing.Size(100, 20);
-            this.labelHueValue.Text = "0°";
-
-            this.labelSaturation.Location = new System.Drawing.Point(450, 210);
-            this.labelSaturation.Size = new System.Drawing.Size(100, 20);
-            this.labelSaturation.Text = "Насыщенность:";
-
-            this.labelSaturationValue.Location = new System.Drawing.Point(750, 210);
-            this.labelSaturationValue.Size = new System.Drawing.Size(100, 20);
-            this.labelSaturationValue.Text = "0%";
-
-            this.labelValue.Location = new System.Drawing.Point(450, 310);
-            this.labelValue.Size = new System.Drawing.Size(100, 20);
-            this.labelValue.Text = "Яркость:";
-
-            this.labelValueValue.Location = new System.Drawing.Point(750, 310);
-            this.labelValueValue.Size = new System.Drawing.Size(100, 20);
-            this.labelValueValue.Text = "0%";
-
-            // Добавление элементов на форму
-            this.Controls.AddRange(new Control[] {
-            this.pictureBoxOriginal,
-            this.pictureBoxResult,
-            this.trackBarHue,
-            this.trackBarSaturation,
-            this.trackBarValue,
-            this.labelHue,
-            this.labelSaturation,
-            this.labelValue,
-            this.buttonLoad,
-            this.buttonSave,
-            this.labelHueValue,
-            this.labelSaturationValue,
-            this.labelValueValue
-        });
-
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxOriginal)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxResult)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.trackBarHue)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.trackBarSaturation)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.trackBarValue)).EndInit();
         }
+
+        #endregion
+
+        private System.Windows.Forms.PictureBox pictureBox2;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.PictureBox pictureBox3;
+        private System.Windows.Forms.DataVisualization.Charting.Chart chart1;
+        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.PictureBox pictureBox4;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel1;
     }
 }
 

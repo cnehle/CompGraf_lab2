@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Lab2_task3.Properties
+namespace lab2.Properties
 {
 
 
